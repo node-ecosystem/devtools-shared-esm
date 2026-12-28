@@ -42,5 +42,5 @@
     "tsdown": "^0.22.7",
     "typescript": "^6.0.3"
   },
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
