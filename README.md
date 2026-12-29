@@ -1,5 +1,7 @@
 # Devtools Shared Monorepo
 
+> **Deprecated:** `mongodb-query-parser`, `shell-bson-parser-esm` and `mongodb-query-parser-esm` are deprecated. Use `@mongodb-js/shell-bson-parser` instead.
+
 Fork of [devtools-shared](https://github.com/mongodb-js/devtools-shared) to support ESM.
 
 | Package ESM | Orginal Package | Synched with official version
